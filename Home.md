@@ -4,12 +4,12 @@
 The idea of "Stickfight" is simple.
 
 Player 1 and player 2 are both stick figures, one on the right side and one on the left side of the level.
-![](https://imgur.com/a/b931Y)
+[[/images/Stickfight.png]]
 
 The goal is to kill the other player with your figure´s fists.
 
 You can move the stick figures with an embeded keyboard in the game so you can play it on your mobile phone.
-![](https://imgur.com/a/9qHct)
+[[/images/Keyboard.png]]
 
 So, to summarize things.
 
